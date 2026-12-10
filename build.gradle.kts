@@ -1,7 +1,7 @@
 val jacksonVersion = "2.23.0"
 val javalinVersion = "7.3.0"
 val micrometerVersion = "1.18.0"
-val postgresqlVersion = "42.7.14"
+val postgresqlVersion = "42.7.15"
 val pamAnsettelsesKodeverkVersion = "1.18"
 val pamStyrkKategoriMapperVersion = "1.20241202-289c80b8"
 val htmlSanitizerVersion = "20261110.1"
@@ -9,7 +9,7 @@ val quartzVersion = "2.5.2"
 val commonsTextVersion = "1.15.0"
 val logbackVersion = "1.6.8"
 val logbackEncoderVersion = "9.0"
-val nimbusVersion = "10.10"
+val nimbusVersion = "10.11"
 val flywayVersion = "13.13.0"
 val hikariVersion = "7.1.0"
 val kafkaClientsVersion = "4.4.0"
@@ -83,7 +83,7 @@ dependencies {
     testImplementation(kotlin("test"))
     testImplementation("org.testcontainers:postgresql:$testContainersVersion")
     testImplementation("org.testcontainers:kafka:$testContainersVersion")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 
     testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
 }
