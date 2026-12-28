@@ -1,4 +1,4 @@
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/jre:openjdk-27@sha256:bb612ed25a0828860a6f8eec0bb4d91899bb864aed6446084b8b92a4f281e875
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/jre:openjdk-27@sha256:9b4eb75ed5c4b0d177f01f8c7100d06f60fa3c5ffe34d1c1069afb63a3e999c0
 
 COPY build/install/*/lib /app/lib
 
